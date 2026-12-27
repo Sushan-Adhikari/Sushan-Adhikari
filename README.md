@@ -12,7 +12,7 @@ Author of several research papers, four of them peer-reviewed, on legal translat
 
 ### Projects you can open
 
-The dates show when each project was first made. In December 2026 I repaired and tested them, and each README says what works, what does not, and how to run it.
+The dates show when each project was first made. In December 2026 I repaired and tested them, and each README says what works, what does not, and how to run it. Each one also has a page on how it works, with drawings and the math.
 
 | | | |
 |---|---|---|
@@ -21,7 +21,7 @@ The dates show when each project was first made. In December 2026 I repaired and
 | **[Agni Netra](https://sushan-adhikari.github.io/Agni-Netra/)** | Forest fire detection with YOLOv8m, a Raspberry Pi and text messages | 2024, [code](https://github.com/Sushan-Adhikari/Agni-Netra) |
 | **[ClaimGuard](https://sushan-adhikari.github.io/claimguard/)** | Insurance fraud detection, and a common mistake that makes it look almost perfect | 2024, [code](https://github.com/Sushan-Adhikari/claimguard) |
 | **[Cosmira](https://sushan-adhikari.github.io/Cosmira/)** | The solar system in 3D. *NASA Space Apps Nepal, People's Choice Award* | 2024, [code](https://github.com/Sushan-Adhikari/Cosmira) |
-| **[MastiskaTrack](https://sushan-adhikari.github.io/MastiskaTrack/)** | A private check for signs of depression, with helplines in Nepal. *The 2023 team version won the AI Crusade Health Track* | 2023, [code](https://github.com/Sushan-Adhikari/MastiskaTrack) |
+| **[MastiskaTrack](https://sushan-adhikari.github.io/MastiskaTrack/)** | A private check for signs of depression and a search in health texts, with helplines in Nepal. *The 2023 team version won the AI Crusade Health Track* | 2023, [code](https://github.com/Sushan-Adhikari/MastiskaTrack) |
 | **[YourInternetCompanion](https://sushan-adhikari.github.io/yourinternetcompanion_frontend/)** | Find people by hobbies and talk to them | 2023 to 2025, [app](https://github.com/Sushan-Adhikari/yourinternetcompanion_frontend), [server](https://github.com/Sushan-Adhikari/yourinternetcompanion_backend) |
 | **[CrowdChain](https://sushan-adhikari.github.io/CrowdFunding-Blockchain/)** | All-or-nothing crowdfunding on a Solidity contract | 2023, [code](https://github.com/Sushan-Adhikari/CrowdFunding-Blockchain) |
 | **[Meeting Suite](https://meeting-suite-three.vercel.app)** | Notes that pick out actions, owners, dates and decisions | 2025, [code](https://github.com/Sushan-Adhikari/Meeting-Suite) |
