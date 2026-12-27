@@ -2,9 +2,11 @@
 
 AI/ML researcher and Computer Engineering graduate (Kathmandu University, CGPA 3.90/4.0). I work on **low-resource NLP, retrieval-augmented generation, and how to tell when a model's answer can be trusted**. I am a teaching assistant at Kathmandu University.
 
-First author of an **ACM ICAIL 2026** demonstration paper on Nepali–English legal translation, four peer-reviewed papers in total, and co-founder of **[Nurvexa](https://nurvexalabs.com)**, an AI medical-education platform in Nepal.
+Author of several research papers, four of them peer-reviewed, on legal translation between Nepali and English, small language models, image forgery and river sediment. Co-founder of **[Nurvexa](https://nurvexalabs.com)**, an AI medical-education platform in Nepal.
 
-🎓 [Google Scholar](https://scholar.google.com/citations?user=k3_mHJUAAAAJ) &nbsp;&nbsp; 🌐 [sushanadhikari.com.np](https://www.sushanadhikari.com.np) &nbsp;&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/sushan-adhikari) &nbsp;&nbsp; ✉️ [sushan.adhikari2060@gmail.com](mailto:sushan.adhikari2060@gmail.com)
+🎓 [Google Scholar](https://scholar.google.com/citations?user=k3_mHJUAAAAJ) &nbsp;&nbsp; 🌐 [sushanadhikari.com.np](https://www.sushanadhikari.com.np) &nbsp;&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/sushan-adhikari) &nbsp;&nbsp; 📅 [Book a meeting](https://www.sushanadhikari.com.np/meet/)
+
+✉️ [adhikarisushan481@gmail.com](mailto:adhikarisushan481@gmail.com) &nbsp;&nbsp; [sushan.adhikari@ku.edu.np](mailto:sushan.adhikari@ku.edu.np)
 
 ---
 
