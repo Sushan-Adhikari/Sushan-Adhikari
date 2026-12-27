@@ -25,6 +25,7 @@ The dates show when each project was first made. In December 2026 I repaired and
 | **[Meeting Suite](https://meeting-suite-three.vercel.app)** | Notes that pick out actions, owners, dates and decisions | 2025, [code](https://github.com/Sushan-Adhikari/Meeting-Suite) |
 | **[SightRead](https://sightread-nine.vercel.app)** | Practise reading piano notes | 2026 |
 | **[Water ripples](https://sushan-adhikari.github.io/water-ripples/)** | A wave simulation you can touch | 2025, [code](https://github.com/Sushan-Adhikari/water-ripples) |
+| **[Semester labs](https://sushan-adhikari.github.io/semester-labs/)** | CPU scheduling, memory allocation and Fourier circles to play with | 2024 to 2026, [code](https://github.com/Sushan-Adhikari/semester-labs) |
 | **[Vaccine registration](https://sushan-adhikari.github.io/Vaccine_Registration_System/)** | Booking and stock for clinics, in C++ | 2023, [code](https://github.com/Sushan-Adhikari/Vaccine_Registration_System) |
 
 ### Research
