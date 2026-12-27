@@ -4,7 +4,7 @@ AI/ML researcher and Computer Engineering graduate (Kathmandu University, CGPA 3
 
 First author of an **ACM ICAIL 2026** demonstration paper on Nepali–English legal translation, four peer-reviewed papers in total, and co-founder of **[Nurvexa](https://nurvexalabs.com)**, an AI medical-education platform in Nepal.
 
-🎓 [Google Scholar](https://scholar.google.com/citations?user=k3_mHJUAAAAJ) &nbsp;·&nbsp; 🌐 [sushanadhikari.com.np](https://www.sushanadhikari.com.np) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/sushan-adhikari) &nbsp;·&nbsp; ✉️ [sushan.adhikari2060@gmail.com](mailto:sushan.adhikari2060@gmail.com)
+🎓 [Google Scholar](https://scholar.google.com/citations?user=k3_mHJUAAAAJ) &nbsp;&nbsp; 🌐 [sushanadhikari.com.np](https://www.sushanadhikari.com.np) &nbsp;&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/sushan-adhikari) &nbsp;&nbsp; ✉️ [sushan.adhikari2060@gmail.com](mailto:sushan.adhikari2060@gmail.com)
 
 ---
 
@@ -61,11 +61,11 @@ All papers are on [Google Scholar](https://scholar.google.com/citations?user=k3_
 
 ### Certifications
 
-Machine Learning Specialization — Andrew Ng (Coursera) · Apache Airflow: DAG Authoring & Fundamentals (Astronomer) · DataCamp (ML, PySpark, SQL) · Embeddings for NLP (OpenHPI)
+Machine Learning Specialization by Andrew Ng (Coursera), Apache Airflow DAG Authoring and Fundamentals (Astronomer), ML, PySpark and SQL tracks (DataCamp), Embeddings for NLP (OpenHPI)
 
 ### Recognition
 
-Hult Prize OnCampus Winner with **Dr. Fish** (fish-disease classification), at the regional summit in Bangkok for Kathmandu University · NASA Space Apps People's Choice · ICT Awards 2024 Finalist · AI Crusade Winner (Health Track) · Mahatma Gandhi Scholarship
+Hult Prize OnCampus Winner with **Dr. Fish** (fish-disease classification), at the regional summit in Bangkok for Kathmandu University. NASA Space Apps People's Choice, ICT Awards 2024 finalist, AI Crusade winner (Health Track), Mahatma Gandhi Scholarship.
 
 ### Beyond the code
 
@@ -100,4 +100,4 @@ Internal Relations & Operations Lead for **KU HackFest 2024** (more than 150 tea
   </picture>
 </p>
 
-<p align="center"><sub>B.Eng. Computer Engineering, Kathmandu University · exchange semester at IIT Palakkad · based in Nepal</sub></p>
+<p align="center"><sub>B.Eng. Computer Engineering, Kathmandu University, with an exchange semester at IIT Palakkad. Based in Nepal</sub></p>
