@@ -24,8 +24,10 @@ The dates show when each project was first made. In December 2026 I repaired and
 | **[CrowdChain](https://sushan-adhikari.github.io/CrowdFunding-Blockchain/)** | All-or-nothing crowdfunding on a Solidity contract | 2023, [code](https://github.com/Sushan-Adhikari/CrowdFunding-Blockchain) |
 | **[Meeting Suite](https://meeting-suite-three.vercel.app)** | Notes that pick out actions, owners, dates and decisions | 2025, [code](https://github.com/Sushan-Adhikari/Meeting-Suite) |
 | **[SightRead](https://sightread-nine.vercel.app)** | Practise reading piano notes | 2026 |
+| **[Cause or coincidence?](https://sushan-adhikari.github.io/cause-or-coincidence/)** | A game about causal discovery: turn and hold dials to find hidden wires | 2026, [code](https://github.com/Sushan-Adhikari/cause-or-coincidence) |
+| **[Fourier](https://sushan-adhikari.github.io/fourier/)** | Change the waves in a drawing, a sound and a picture | 2026, [code](https://github.com/Sushan-Adhikari/fourier) |
 | **[Water ripples](https://sushan-adhikari.github.io/water-ripples/)** | A wave simulation you can touch | 2025, [code](https://github.com/Sushan-Adhikari/water-ripples) |
-| **[Semester labs](https://sushan-adhikari.github.io/semester-labs/)** | CPU scheduling, memory allocation and Fourier circles to play with | 2024 to 2026, [code](https://github.com/Sushan-Adhikari/semester-labs) |
+| **[Semester labs](https://sushan-adhikari.github.io/semester-labs/)** | CPU scheduling and memory allocation to play with | 2024, [code](https://github.com/Sushan-Adhikari/semester-labs) |
 | **[Vaccine registration](https://sushan-adhikari.github.io/Vaccine_Registration_System/)** | Booking and stock for clinics, in C++ | 2023, [code](https://github.com/Sushan-Adhikari/Vaccine_Registration_System) |
 
 ### Research
